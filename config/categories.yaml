@@ -1,0 +1,49 @@
+categories:
+  bug:
+    description: "Software defects, errors, or malfunctions that cause incorrect or unexpected results"
+    keywords: ["bug", "fix", "error", "issue", "defect", "crash", "broken"]
+    examples:
+      - "Login page crashes when submitting empty form"
+      - "API returns 500 error for invalid parameters"
+
+  feature:
+    description: "New functionality, enhancements, or capabilities added to the system"
+    keywords: ["feature", "new", "enhancement", "implement", "add"]
+    examples:
+      - "Add dark mode theme"
+      - "Implement export to PDF functionality"
+
+  improvement:
+    description: "Enhancements to existing features without changing core functionality"
+    keywords: ["improve", "enhance", "optimize", "better"]
+    examples:
+      - "Improve search performance"
+      - "Enhance user interface responsiveness"
+
+  technical_debt:
+    description: "Code refactoring, cleanup, or technical improvements"
+    keywords: ["refactor", "cleanup", "technical debt", "optimize", "legacy"]
+    examples:
+      - "Refactor payment processing service"
+      - "Update deprecated libraries"
+
+  documentation:
+    description: "Creating or updating documentation, guides, or knowledge base articles"
+    keywords: ["documentation", "docs", "readme", "guide", "tutorial"]
+    examples:
+      - "Update API documentation"
+      - "Create user onboarding guide"
+
+  operations:
+    description: "Infrastructure, deployment, monitoring, or maintenance tasks"
+    keywords: ["deploy", "monitor", "infrastructure", "server", "maintenance"]
+    examples:
+      - "Database backup procedure"
+      - "Server monitoring setup"
+
+  research:
+    description: "Investigation, analysis, or exploration of new technologies or approaches"
+    keywords: ["research", "investigate", "spike", "analysis", "feasibility"]
+    examples:
+      - "Research new database technologies"
+      - "Feasibility study for mobile app"

@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  jira-classifier:
+    build: .
+    container_name: jira-ai-classifier
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+      - ./logs:/app/logs
+      - ./config:/app/config
+    env_file:
+      - .env
+    working_dir: /app
+    command: ["python", "main.py"]
+    
+  # Optional: Add a web interface for results
+  results-viewer:
+    image: nginx:alpine
+    container_name: results-viewer
+    ports:
+      - "8080:80"
+    volumes:
+      - ./outputs:/usr/share/nginx/html
+    depends_on:
+      - jira-classifier
